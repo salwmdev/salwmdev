@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there, I'm Mohammed Khaled Al-Salloum 👋
 
-<!--
-**salwmdev/salwmdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Computer Engineering Student | Passionate about Software Development, Problem Solving, and Artificial Intelligence.
 
-Here are some ideas to get you started:
+🛠️ Skills & Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Programming Languages: Python, C++, HTML, CSS
+• Tools: Git, GitHub, VS Code
+• Interests: Algorithms, Web Development, Data Structures
+
+📌 Featured Projects
+
+1. Student Grade Management System (Python): A console-based tool to calculate GPA and manage student records.
+2. Personal Portfolio Website (HTML/CSS): A responsive landing page showcasing my academic journey and skills.
+3. Classic Number Guessing & Logic Game (C++): An algorithmic game implementing binary search logic and score tracking.
+📫 How to reach me: abdalrahmanaloto@gmail.com
